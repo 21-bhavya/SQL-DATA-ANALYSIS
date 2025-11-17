@@ -50,10 +50,9 @@ The repository includes SQL queries demonstrating:
 ## Contribution
 Contributions, issues, and feature requests are welcome. Feel free to fork the repository and submit pull requests.
 
-## License
-Specify license information here if applicable.
 
 ---
 
 *This README file serves to guide users in understanding, running, and extending the sales and returns data analysis project.*
+
 
